@@ -3,7 +3,7 @@ package example_test
 import (
 	"fmt"
 
-	"github.com/hsiaoairplane/gotest/example"
+	"github.com/jenting/gointerview/testing/example"
 )
 
 func ExampleToLower() {
